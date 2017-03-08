@@ -1,4 +1,4 @@
-- Let us imagine we now have 100.000 Facebook pages to get fans count of, every 10 minutes. Please provide a quick answer to the following questions:
+Let us imagine we now have 100.000 Facebook pages to get fans count of, every 10 minutes. Please provide a quick answer to the following questions:
 
 ## What would you change in your architecture to cope with the load?
 
