@@ -11,5 +11,3 @@ Facebook is likely going to limit the number of API calls, at 100 000 API calls 
 ## How would you propose to control data quality?
 
 To compare the newly crawled data to the previously crawled data and if the growth exceeds or is drastically lower than a certain threshold then we can flag it as an inconsistency.
-
-- Any other comments you might find useful
